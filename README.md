@@ -307,14 +307,4 @@ This project is developed for **educational and research purposes**.
 ---
 
 # Author
-
-### Project Lead
-
-**Sampreeth Kastoori**
-
-### Team Members
-
-- Saketh Reddy Bommireddy
 - Reddy Praneeth
-- Bijjam Amarendra Reddy
-- Neetipalli Lakshmi Malliswari
